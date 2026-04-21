@@ -23,20 +23,6 @@ The tool currently checks the following AWS services:
 
 **Please Note:** This script will scan and check **all** applicable resources (ALBs, NLBs, and API Gateways) within the AWS account and region currently configured in your environment. Please ensure you are targeting the correct environment and have the necessary permissions before running the compliance checks.
 
----
-
-## Security Scanning
-
-This project uses [Trivy](https://github.com/aquasecurity/trivy) for continuous security scanning. A GitHub Actions workflow is included to automatically scan the codebase for vulnerabilities, misconfigurations, and exposed secrets on every push and pull request.
-
-To run Trivy locally on your machine, install the Trivy CLI and run the following command in the project root:
-
-```sh
-trivy fs .
-```
-
----
-
 ## Prerequisites
 
 Before you begin, ensure you have the following installed:
